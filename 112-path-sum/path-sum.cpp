@@ -11,7 +11,7 @@
  */
 class Solution {
 public:
-     int target(TreeNode*root,int sum,int&targetSum,int&status)
+     int target(TreeNode*root,int sum,int targetSum,int&status)
      {
          if(root==NULL)
          {
