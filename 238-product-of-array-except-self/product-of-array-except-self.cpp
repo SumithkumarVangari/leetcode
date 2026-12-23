@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> productExceptSelf(vector<int>& nums) {
         int n=nums.size(),cnt=0;
-        double prdt=1;
+        long long prdt=1;
         vector<int>ans;
         for(int i=0;i<n;i++)
         {
